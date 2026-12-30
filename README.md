@@ -3,8 +3,8 @@
 </a>
 
 <!--START_SECTION:lapras-card-->
-<p align="center"><a href="https://lapras.com/public/taro" target="_blank" rel="noopener noreferrer"><img alt="taro's scores on LAPRAS are as follows: Engineering: 4.11 out of 5.0, Business: 3.48 out of 5.0, Influence: 3.63 out of 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=4.11&b=3.48&i=3.63&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=en" width="400" ></a>  
-Last Updated on 12/29/2026, 5:44:01 AM</p>
+<p align="center"><a href="https://lapras.com/public/taro" target="_blank" rel="noopener noreferrer"><img alt="taro's scores on LAPRAS are as follows: Engineering: 4.17 out of 5.0, Business: 3.48 out of 5.0, Influence: 3.63 out of 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=4.17&b=3.48&i=3.63&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=en" width="400" ></a>  
+Last Updated on 12/30/2026, 4:45:03 AM</p>
 <!--END_SECTION:lapras-card-->
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taro-28&theme=dracula&count_private=true)
